@@ -1,0 +1,8 @@
+{
+  "name": "كيبورد زهراء",
+  "description": "لوحة مفاتيح زجاجية احترافية بتأثير الزجاج الشفاف تدعم جميع لغات العالم مع تخصيص كامل للمظهر واللغات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

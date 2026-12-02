@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">كيبورد زهراء</string>
+    <string name="ime_service_name">كيبورد زهراء</string>
+    <string name="label_subtype_generic">%s</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_languages">اللغات</string>
+    <string name="nav_glass">الثيمات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="developer_section_title">عن المطور</string>
+    <string name="developer_credit_message">تم تطوير هذا التطبيق بواسطة حمزة الإبراهيم</string>
+    <string name="welcome_dialog_title">أهلاً بك في كيبورد زهراء</string>
+    <string name="welcome_dialog_action">ابدأ الآن</string>
+    <string name="android_support_title">دعم أندرويد 11 وما فوق</string>
+    <string name="android_support_body">متوافق بالكامل مع أندرويد 11 حتى أندرويد 16، ويشمل الملء التلقائي المضمّن لكلمات المرور، وتوافق الحواف الكاملة وشريط التنقل الشفاف، والتمويه الزجاجي، وإيماءة الرجوع التنبؤية.</string>
+</resources>
